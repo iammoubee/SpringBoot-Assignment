@@ -5,7 +5,7 @@
 **Department:** ICT  
 **Topic:** Spring Boot Cognitive Skills Assessment
 
-**GitHub Repository URL:** [Add Your GitHub Repository URL Here]
+**GitHub Repository URL:** https://github.com/iammoubee/SpringBoot-Assignment/tree/main
 
 ---
 
